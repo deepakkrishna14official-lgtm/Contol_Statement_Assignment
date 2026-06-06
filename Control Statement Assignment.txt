@@ -1,0 +1,55 @@
+1.
+package javabasic;
+
+public class ControlStatmentAssignment {
+
+	public static void main(String[] args) {
+		int a = 14;
+		
+		if(a % 2 == 0) {
+			System.out.println("a is Even Number");
+		}else {
+			System.out.println("a is Odd Number");
+		}
+
+	}
+
+}
+
+
+Expected Result:
+
+80 is Even Number
+
+
+
+
+2.
+package javabasic;
+
+public class LoopingStatemetAssignment {
+
+	public static void main(String[] args) {
+		for (int i = 1; i <= 10; i++) {
+			
+			System.out.println("hello");
+		}
+
+	}
+
+}
+
+
+Expected Result:
+
+hello
+hello
+hello
+hello
+hello
+hello
+hello
+hello
+hello
+hello
+
